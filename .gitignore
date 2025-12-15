@@ -1,0 +1,10 @@
+/build/
+/.dart_tool/
+/.packages
+.pub/
+/android/.gradle/
+/android/local.properties
+/ios/Pods/
+/ios/.symlinks/
+*.log
+*.iml
